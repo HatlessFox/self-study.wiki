@@ -1,4 +1,8 @@
 Subject plans:
 
-### Programming Languages
+#### Programming Languages
 [[Common Lisp]]
+
+#### Math
+[[Lineal Algebra]]
+[[Probability and Statistics]]
